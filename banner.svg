@@ -1,0 +1,61 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0B3A47"/>
+
+  <!-- Faint ledger grid: horizontal rules -->
+  <g stroke="#124B5B" stroke-width="1">
+    <line x1="0" y1="90"  x2="1200" y2="90"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="360" x2="1200" y2="360"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+  </g>
+  <!-- Ledger margin rule (signature element) -->
+  <line x1="72" y1="0" x2="72" y2="540" stroke="#D9A441" stroke-width="2" opacity="0.85"/>
+  <line x1="80" y1="0" x2="80" y2="540" stroke="#D9A441" stroke-width="1" opacity="0.35"/>
+
+  <!-- Eyebrow -->
+  <text x="104" y="76" font-family="Inter" font-size="19" font-weight="600" letter-spacing="4" fill="#D9A441">CHARTERED ACCOUNTANTS · EST. 2015 · 800+ CLIENTS NATIONWIDE</text>
+
+  <!-- Firm name -->
+  <text x="100" y="158" font-family="EB Garamond" font-size="76" fill="#F5EFE3">OSL Consulting <tspan font-size="46" fill="#B8CDD4">Sdn Bhd</tspan></text>
+
+  <!-- Tagline -->
+  <text x="104" y="212" font-family="Inter" font-size="27" font-weight="500" fill="#B8CDD4">Compliance made simple for Malaysian SMEs</text>
+
+  <!-- Services: two columns with gold ticks -->
+  <g font-family="Inter" font-size="24" font-weight="500" fill="#F5EFE3">
+    <!-- Column 1 -->
+    <text x="132" y="286">Audit Exemption Reports</text>
+    <text x="132" y="336">Accounting &amp; Bookkeeping</text>
+    <text x="132" y="386">Corporate &amp; Personal Tax</text>
+    <text x="132" y="436">Tax Planning</text>
+    <!-- Column 2 -->
+    <text x="672" y="286">MyInvois e-Invoicing Readiness</text>
+    <text x="672" y="336">Transfer Pricing Documentation</text>
+    <text x="672" y="386">Payroll Services</text>
+    <text x="672" y="436">Internal Controls &amp; Costing</text>
+  </g>
+  <!-- Tick marks -->
+  <g stroke="#D9A441" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 278 l6 7 12 -13"/>
+    <path d="M104 328 l6 7 12 -13"/>
+    <path d="M104 378 l6 7 12 -13"/>
+    <path d="M104 428 l6 7 12 -13"/>
+    <path d="M644 278 l6 7 12 -13"/>
+    <path d="M644 328 l6 7 12 -13"/>
+    <path d="M644 378 l6 7 12 -13"/>
+    <path d="M644 428 l6 7 12 -13"/>
+  </g>
+
+  <!-- Credentials line -->
+  <text x="104" y="500" font-family="Inter" font-size="20" fill="#7FA3AE">CA(M) &amp; CPA(M) professionals · MIA-registered · Bahasa Malaysia &amp; English</text>
+
+  <!-- Contact strip -->
+  <rect x="0" y="540" width="1200" height="90" fill="#D9A441"/>
+  <g font-family="Inter" fill="#0B3A47">
+    <text x="104" y="578" font-size="18" font-weight="600" letter-spacing="2">CONTACT US TODAY</text>
+    <text x="104" y="612" font-size="28" font-weight="700">WhatsApp 019-7399001</text>
+    <text x="500" y="612" font-size="28" font-weight="500">lingoon@oslconsultingsb.com</text>
+  </g>
+</svg>
