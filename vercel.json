@@ -1,0 +1,30 @@
+{
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/ms", "destination": "/ms-index.html" },
+    { "source": "/ms/", "destination": "/ms-index.html" },
+    { "source": "/ms/index.html", "destination": "/ms-index.html" },
+    { "source": "/ms/:page", "destination": "/ms-:page" },
+    { "source": "/zh", "destination": "/zh-index.html" },
+    { "source": "/zh/", "destination": "/zh-index.html" },
+    { "source": "/zh/index.html", "destination": "/zh-index.html" },
+    { "source": "/zh/:page", "destination": "/zh-:page" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" }
+      ]
+    },
+    {
+      "source": "/(ms-.*|zh-.*)",
+      "headers": [ { "key": "X-Robots-Tag", "value": "noindex" } ]
+    }
+  ]
+}

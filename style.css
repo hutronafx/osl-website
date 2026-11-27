@@ -83,12 +83,12 @@ header.site {
 .nav-links a:hover, .nav-links a.active { color: var(--navy-2); box-shadow: inset 0 -2px 0 var(--gold); }
 
 .lang-switch { display: flex; gap: 2px; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--cream); }
-.lang-switch button {
+.lang-switch a, .lang-switch button {
   border: 0; background: transparent; cursor: pointer;
   font-family: var(--font-body); font-size: 0.8rem; font-weight: 600;
   color: var(--grey); padding: 4px 10px; border-radius: 999px;
 }
-.lang-switch button.active { background: var(--navy); color: #fff; }
+.lang-switch a.active, .lang-switch button.active { background: var(--navy); color: #fff; }
 
 .btn {
   display: inline-flex; align-items: center; gap: 9px;
@@ -181,18 +181,13 @@ header.site {
 .why-item p { color: var(--grey); font-size: 0.95rem; }
 
 /* testimonials */
-.quote-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
-.quote-card .stars { color: var(--gold); letter-spacing: 3px; margin-bottom: 12px; }
-.quote-card blockquote { font-size: 0.98rem; color: var(--ink); margin-bottom: 16px; }
-.quote-card .who { font-weight: 600; font-size: 0.9rem; color: var(--navy); }
-.quote-card .who span { display: block; font-weight: 400; color: var(--grey); font-size: 0.84rem; }
 
 /* CTA band */
 .cta-band { background: linear-gradient(120deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; }
 .cta-band .container { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 64px 0; flex-wrap: wrap; }
 .cta-band h2 { color: #fff; margin-bottom: 8px; }
 .cta-band p { color: #BFC7DC; max-width: 520px; }
-.cta-band .hero-ctas { flex: 0 0 auto; }
+.cta-band .hero-ctas { flex: 0 1 auto; max-width: 100%; }
 
 /* ---------- Page hero (inner pages) ---------- */
 .page-hero { background: linear-gradient(120deg, var(--navy-deep), var(--navy-2)); color: #fff; padding: 72px 0 60px; }
@@ -353,4 +348,50 @@ footer.site a:hover { color: var(--gold-light); }
   .topbar .container { justify-content: center; }
   .foot-main { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
+}
+
+/* ---------- 2026-11 review fixes ---------- */
+html, body { overflow-x: clip; }
+.topbar .ti { vertical-align: -2px; margin-right: 5px; }
+.topbar .tb-sep { margin: 0 8px; opacity: .55; }
+.lang-switch a { display: inline-block; white-space: nowrap; line-height: 1.5; text-decoration: none; }
+.lang-switch a:hover { color: var(--navy); }
+.lang-switch a.active:hover { color: #fff; }
+.foot-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.foot-bottom a:hover { color: var(--gold-light); }
+
+/* contact form: honeypot + consent */
+.hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
+.consent { display: flex; gap: 10px; align-items: flex-start; font-size: 0.85rem; color: var(--grey); margin: 4px 0 18px; line-height: 1.5; cursor: pointer; }
+.consent input { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--navy); }
+.consent a { color: var(--navy); text-decoration: underline; }
+
+/* privacy notice */
+.legal { max-width: 780px; }
+.legal-date { color: var(--grey); font-size: 0.9rem; margin-bottom: 8px; }
+.legal h2 { font-size: 1.45rem; margin: 34px 0 10px; }
+.legal p, .legal li { color: var(--ink); line-height: 1.75; }
+.legal ul { padding-left: 22px; margin-bottom: 12px; }
+.legal li { margin-bottom: 6px; }
+.legal a { color: var(--navy-2); text-decoration: underline; }
+
+@media (max-width: 720px) {
+  .topbar { font-size: 0.78rem; }
+  .topbar .container { justify-content: center; }
+  .topbar .tb-hours, .topbar .tb-hide { display: none; }
+  .nav { padding: 10px 0; gap: 10px; }
+  .brand { gap: 9px; min-width: 0; }
+  .brand img { width: 38px; height: 38px; }
+  .brand .brand-name { font-size: 0.98rem; }
+  .brand .brand-tag { display: none; }
+  .nav-cta { gap: 8px; }
+  .lang-switch a, .lang-switch button { padding: 4px 8px; font-size: 0.76rem; }
+  .cta-band .container { padding: 48px 0; }
+  .cta-band .hero-ctas { width: 100%; }
+  .cta-band .hero-ctas .btn, .hero .hero-ctas .btn { flex: 1 1 auto; justify-content: center; text-align: center; }
+  .foot-bottom { flex-direction: column; }
+}
+@media (max-width: 380px) {
+  .brand .brand-name { font-size: 0.9rem; }
+  .lang-switch a, .lang-switch button { padding: 4px 6px; }
 }

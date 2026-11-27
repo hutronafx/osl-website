@@ -15,7 +15,7 @@
   <line x1="80" y1="0" x2="80" y2="540" stroke="#D9A441" stroke-width="1" opacity="0.35"/>
 
   <!-- Eyebrow -->
-  <text x="104" y="76" font-family="Inter" font-size="19" font-weight="600" letter-spacing="4" fill="#D9A441">CHARTERED ACCOUNTANTS · EST. 2015 · 800+ CLIENTS NATIONWIDE</text>
+  <text x="104" y="76" font-family="Inter" font-size="19" font-weight="600" letter-spacing="4" fill="#D9A441">CHARTERED ACCOUNTANTS · EST. 2015 · 700+ CLIENTS</text>
 
   <!-- Firm name -->
   <text x="100" y="158" font-family="EB Garamond" font-size="76" fill="#F5EFE3">OSL Consulting <tspan font-size="46" fill="#B8CDD4">Sdn Bhd</tspan></text>
@@ -34,7 +34,7 @@
     <text x="672" y="286">MyInvois e-Invoicing Readiness</text>
     <text x="672" y="336">Transfer Pricing Documentation</text>
     <text x="672" y="386">Payroll Services</text>
-    <text x="672" y="436">Internal Controls &amp; Costing</text>
+    <text x="672" y="436">Internal Audit &amp; Controls</text>
   </g>
   <!-- Tick marks -->
   <g stroke="#D9A441" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -49,13 +49,13 @@
   </g>
 
   <!-- Credentials line -->
-  <text x="104" y="500" font-family="Inter" font-size="20" fill="#7FA3AE">CA(M) &amp; CPA(M) professionals · MIA-registered · Bahasa Malaysia &amp; English</text>
+  <text x="104" y="500" font-family="Inter" font-size="20" fill="#7FA3AE">CA(M) &amp; CPA(M) professionals · MIA-registered · English, Bahasa Malaysia &amp; Chinese</text>
 
   <!-- Contact strip -->
   <rect x="0" y="540" width="1200" height="90" fill="#D9A441"/>
   <g font-family="Inter" fill="#0B3A47">
     <text x="104" y="578" font-size="18" font-weight="600" letter-spacing="2">CONTACT US TODAY</text>
-    <text x="104" y="612" font-size="28" font-weight="700">WhatsApp 019-7399001</text>
+    <text x="104" y="612" font-size="28" font-weight="700">WhatsApp 017-5499001</text>
     <text x="500" y="612" font-size="28" font-weight="500">lingoon@oslconsultingsb.com</text>
   </g>
 </svg>

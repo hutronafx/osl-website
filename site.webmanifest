@@ -1,0 +1,12 @@
+{
+  "name": "OSL Consulting Sdn Bhd",
+  "short_name": "OSL Consulting",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#0B3A47",
+  "background_color": "#F7F4EC",
+  "display": "browser",
+  "start_url": "/"
+}
