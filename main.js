@@ -12,6 +12,18 @@
       });
     }
 
+    // WhatsApp button: on the homepage, keep it out of the way until the hero has been scrolled past
+    var fab = document.querySelector(".wa-float");
+    var trust = document.querySelector(".trustbar");
+    if (fab && trust) {
+      var check = function () {
+        var past = trust.getBoundingClientRect().bottom < 0;
+        fab.classList.toggle("wa-hidden", !past);
+      };
+      check();
+      window.addEventListener("scroll", check, { passive: true });
+    }
+
     // contact form success message (after FormSubmit redirect)
     if (location.search.indexOf("sent=1") !== -1) {
       var ok = document.querySelector(".form-success");

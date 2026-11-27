@@ -112,6 +112,7 @@ def jsonld(page, lang, title, desc):
             '@type': 'Person', '@id': person,
             'name': 'Oon Seow Ling', 'alternateName': '温晓琳',
             'jobTitle': 'Founder',
+            'image': BASE + '/seow-ling.jpg',
             'worksFor': {'@id': org},
             'hasCredential': [
                 {'@type': 'EducationalOccupationalCredential', 'name': 'Chartered Accountant, CA(M)',
@@ -200,6 +201,8 @@ def build_page(page, lang, d, template):
         el.append(BeautifulSoup(dic[key], 'html.parser'))
     for el in soup.select('[data-i18n-ph]'):
         el['placeholder'] = dic[el['data-i18n-ph']]
+    for el in soup.select('[data-i18n-alt]'):
+        el['alt'] = dic[el['data-i18n-alt']]
 
     # internal links -> language-specific URLs; assets -> absolute
     for a in soup.find_all('a', href=True):
