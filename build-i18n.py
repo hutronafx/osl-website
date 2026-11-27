@@ -97,11 +97,9 @@ def jsonld(page, lang, title, desc):
                 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
                 'opens': '09:00', 'closes': '17:00'}],
             'contactPoint': [
-                {'@type': 'ContactPoint', 'contactType': 'customer service', 'name': 'Office',
+                {'@type': 'ContactPoint', 'contactType': 'customer service', 'name': 'Office & WhatsApp',
                  'telephone': '+60197399001', 'email': 'lingoon@oslconsultingsb.com',
-                 'availableLanguage': ['English', 'Malay', 'Chinese']},
-                {'@type': 'ContactPoint', 'contactType': 'customer service', 'name': 'WhatsApp',
-                 'telephone': '+60175499001', 'url': 'https://wa.me/60175499001',
+                 'url': 'https://wa.me/60197399001',
                  'availableLanguage': ['English', 'Malay', 'Chinese']}],
             'knowsLanguage': ['en', 'ms', 'zh'],
             'priceRange': 'RM',
@@ -208,8 +206,8 @@ def build_page(page, lang, d, template):
         new = rewrite_href(a['href'], lang)
         if new:
             a['href'] = new
-        if a['href'].startswith('https://wa.me/60175499001?text=Hi%20OSL%20Consulting'):
-            a['href'] = 'https://wa.me/60175499001?text=' + WA_TEXT[lang]
+        if a['href'].startswith('https://wa.me/60197399001?text=Hi%20OSL%20Consulting'):
+            a['href'] = 'https://wa.me/60197399001?text=' + WA_TEXT[lang]
     for tag, attr in (('img', 'src'), ('script', 'src')):
         for el in soup.find_all(tag, **{attr: True}):
             if not el[attr].startswith(('/', 'http')):
